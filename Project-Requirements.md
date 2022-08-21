@@ -92,7 +92,7 @@ Treachery Cards:
 ```
 
 ## Running the bot
-In order to make development of the bot easier and less prone to issues, a game is meant to stay on a single version of the bot and upgraded between versions.  An instance of the bot will be associated with a single Discord Channel Category.  The goal is to make it so that this bot can be run by anyone with minimal technical skills.  The bot and all of its dependencies will be automatically packaged inside a Docker container with each release and can be run using Docker desktop.
+In order to make development of the bot easier and less prone to issues, a game is meant to stay on a single version of the bot and upgraded between games.  An instance of the bot will be associated with a single Discord Channel Category.  The goal is to make it so that this bot can be run by anyone with minimal technical skills.  The bot and all of its dependencies will be automatically packaged inside a Docker container with each release and can be run using Docker desktop.
 
 Also, all game state data should be stored inside of Discord.  This way we won't have to worry about database access/issues, someone's computer crashing and losing a game, etc...
 
