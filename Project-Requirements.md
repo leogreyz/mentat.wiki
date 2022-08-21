@@ -81,6 +81,7 @@ In this example, `game` is a prefix for game-level resources (in this case `game
 
 So in this example if it was Round 4, the Atreides had 6 Spice, 10 forces lost, Alia as a traitor, and a Karama and Snooper as treachery cards, they would see the following in their info channel:
 
+```
 :atreides: Round 4 Info :atreides:
 Spice: 6 :spice4:
 Kwisatz Haderach
@@ -88,6 +89,7 @@ Traitor: Alia (Bene Gesserit)
 Treachery Cards:
 * Karama
 * Snooper
+```
 
 ## Running the bot
 In order to make development of the bot easier and less prone to issues, a game is meant to stay on a single version of the bot and upgraded between versions.  An instance of the bot will be associated with a single Discord Channel Category.  The goal is to make it so that this bot can be run by anyone with minimal technical skills.  The bot and all of its dependencies will be automatically packaged inside a Docker container with each release and can be run using Docker desktop.
